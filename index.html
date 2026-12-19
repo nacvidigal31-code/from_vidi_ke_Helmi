@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Helmi ❤ — From Vidi</title>
+<meta name="description" content="A birthday surprise for Helmi, made with love by Vidi.">
+<meta name="theme-color" content="#f8d2da">
+<link rel="preload" href="images/helmi-13.jpg" as="image">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="intro-open">
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-heart" viewBox="0 0 32 32"><path fill="currentColor" d="M16 28C8 22 3.5 17 3.5 11.5 3.5 7.5 6.5 5 10 5c2.6 0 4.8 1.4 6 3.8C17.2 6.4 19.4 5 22 5c3.5 0 6.5 2.5 6.5 6.5C28.5 17 24 22 16 28Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 32 32"><path fill="currentColor" d="M16 2c1 10 5 14 14 14-9 1-13 5-14 14-1-9-5-13-14-14 9 0 13-4 14-14Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 10a6 6 0 1 1 0 12 6 6 0 0 1 0-12ZM16 3v3M16 26v3M3 16h3M26 16h3M6.8 6.8l2.1 2.1M23.1 23.1l2.1 2.1M6.8 25.2l2.1-2.1M23.1 8.9l2.1-2.1"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 4a12 12 0 1 1 0 24 12 12 0 0 1 0-24ZM11 19c2.8 3 7.2 3 10 0M12 13v1M20 13v1"/></symbol>
+  <symbol id="i-path" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 26 12 10l5 8 3-4 9 12Z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M25 20A11 11 0 0 1 12 7a11 11 0 1 0 13 13Z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 15 16 6l11 9M8 13v13h16V13M13 26v-7h6v7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l12.5-7.5Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></symbol>
+</svg>
+
+<!-- Heart intro card: shown first on every visit -->
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+  <div class="intro-heart">
+    <svg class="intro-shape" viewBox="0 0 512 470" aria-hidden="true" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e88a9b"/><stop offset=".55" stop-color="#ba5e6f"/><stop offset="1" stop-color="#883b4c"/></linearGradient>
+        <radialGradient id="hs" cx=".32" cy=".22" r=".45"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <path fill="url(#hg)" d="M256 462C120 360 8 268 8 150 8 70 70 8 148 8c46 0 86 22 108 58C278 30 318 8 364 8c78 0 140 62 140 142 0 118-112 210-248 312Z"/>
+      <path fill="url(#hs)" d="M256 462C120 360 8 268 8 150 8 70 70 8 148 8c46 0 86 22 108 58C278 30 318 8 364 8c78 0 140 62 140 142 0 118-112 210-248 312Z"/>
+      <path fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-dasharray="8 8" d="M256 438C132 344 30 262 30 152 30 82 84 30 150 30c44 0 82 24 106 64 24-40 62-64 106-64 66 0 120 52 120 122 0 110-102 192-226 286Z"/>
+    </svg>
+    <div class="intro-txt">
+      <p class="intro-top">Happy Birthday</p>
+      <h2 class="intro-name" id="introTitle">My Love Helmi</h2>
+      <p class="intro-age">Your 24th Birthday</p>
+      <p class="intro-from">From Vidi ❤</p>
+      <button class="intro-ok" id="introOk" type="button">OK</button>
+    </div>
+  </div>
+</div>
+
+<canvas id="hearts" aria-hidden="true"></canvas>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <a class="brand" href="#home">Vidi &amp; Helmi</a>
+  <nav aria-label="Main">
+    <ul id="menu">
+      <li><a class="link" href="#story">Our Story</a></li>
+      <li><a class="link" href="#wishes">Wishes</a></li>
+      <li><a class="link" href="#memories">Memories</a></li>
+      <li><a class="link" href="#letter">Letter</a></li>
+      <li><a class="link" href="#surprise">Surprise</a></li>
+    </ul>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+    <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+  </button>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">20 December · A day made for you</span>
+      <h1 class="reveal" data-delay="1">
+        <span class="l1">Happy Birthday,</span>
+        <span class="l2">Helmi <span class="heart" aria-hidden="true">❤</span></span>
+      </h1>
+      <div class="hero-msg glass reveal" data-delay="2">
+        <p>Today the world celebrates the day you arrived, and I celebrate the day you became my whole world. Thank you for your smile, your heart, and for choosing me. I love you, today and always.</p>
+        <p class="sig">— Vidi</p>
+      </div>
+      <div class="reveal" data-delay="3" style="display:grid;gap:12px;justify-items:inherit">
+        <p class="count-label" id="countLabel">Counting down to your birthday</p>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="cell glass"><b id="cd-d">0</b><span>Days</span></div>
+          <div class="cell glass"><b id="cd-h">0</b><span>Hours</span></div>
+          <div class="cell glass"><b id="cd-m">0</b><span>Min</span></div>
+          <div class="cell glass"><b id="cd-s">0</b><span>Sec</span></div>
+        </div>
+      </div>
+      <div class="hero-acts reveal" data-delay="3">
+        <a class="btn" href="#surprise"><svg><use href="#i-heart"/></svg>Open your surprise</a>
+        <a class="btn ghost" href="#story">Read our story</a>
+      </div>
+    </div>
+
+    <div class="hero-art reveal" data-delay="2">
+      <div class="ring"></div>
+      <div class="arch"><img src="images/helmi-13.jpg" alt="Helmi smiling and making a peace sign" width="516" height="916" fetchpriority="high"></div>
+      <div class="polaroid p1"><img src="images/thumbs/helmi-11.jpg" alt="Helmi winking with a big smile" width="560" height="315"></div>
+      <div class="polaroid p2"><img src="images/thumbs/helmi-24.jpg" alt="Helmi in the snow under evening lights" width="315" height="560"></div>
+    </div>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<!-- ================= LOVE STORY ================= -->
+<section class="section" id="story">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal">Since 13 October 2026</span>
+      <h2 class="title reveal" data-delay="1">Our Love Story</h2>
+      <p class="lead reveal" data-delay="2">Every love story is beautiful, but ours is my favourite. It is still young, still blooming, and already the best thing that has ever happened to me.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat glass reveal"><b id="st-days">0</b><span>Days together</span></div>
+      <div class="stat glass reveal" data-delay="1"><b id="st-hours">0</b><span>Hours of us</span></div>
+      <div class="stat glass reveal" data-delay="2"><b id="st-age">24</b><span>Beautiful years</span></div>
+      <div class="stat glass reveal" data-delay="3"><b>∞</b><span>Reasons I love you</span></div>
+    </div>
+
+    <div class="timeline">
+      <article class="t-item glass reveal">
+        <div class="t-photo"><img src="images/thumbs/helmi-11.jpg" alt="Helmi winking at the camera" loading="lazy" width="560" height="315"></div>
+        <div>
+          <span class="t-date">13 October 2026</span>
+          <h3>The day we began</h3>
+          <p>On this day, you and I became “us”. I did not know a single day could change my life, until you said yes and my heart finally found its home.</p>
+        </div>
+      </article>
+      <article class="t-item glass reveal">
+        <div class="t-photo"><img src="images/thumbs/helmi-23.jpg" alt="Helmi laughing on a video call" loading="lazy" width="252" height="560" style="object-position:50% 30%"></div>
+        <div>
+          <span class="t-date">Our nights</span>
+          <h3>Late calls, close hearts</h3>
+          <p>Long video calls, silly faces, sleepy goodnights. No screen and no distance has ever been strong enough to keep your laughter from reaching my heart.</p>
+        </div>
+      </article>
+      <article class="t-item glass reveal">
+        <div class="t-photo"><img src="images/thumbs/helmi-19.jpg" alt="Helmi standing at a bus stop on a cold city street" loading="lazy" width="315" height="560" style="object-position:50% 60%"></div>
+        <div>
+          <span class="t-date">Every day</span>
+          <h3>Your world became mine</h3>
+          <p>Snowy streets, green forests, mountain views and simple coffee breaks. Every photo you share with me feels like a small piece of the life I want to share with you.</p>
+        </div>
+      </article>
+      <article class="t-item glass reveal">
+        <div class="t-photo"><img src="images/thumbs/helmi-13.jpg" alt="Helmi smiling with a peace sign" loading="lazy" width="315" height="560" style="object-position:50% 35%"></div>
+        <div>
+          <span class="t-date">20 December 2026</span>
+          <h3>Your first birthday as mine</h3>
+          <p>Today you turn 24, and this is the first birthday I get to celebrate as yours. I promise it will not be the last.</p>
+        </div>
+      </article>
+      <article class="t-item glass reveal">
+        <div class="t-photo"><img src="images/thumbs/helmi-15.jpg" alt="Helmi with a mountain in the background" loading="lazy" width="315" height="560" style="object-position:50% 40%"></div>
+        <div>
+          <span class="t-date">Forever</span>
+          <h3>Our next chapter</h3>
+          <p>More adventures, more birthdays, more mornings side by side. The best pages of our story are still waiting to be written, together.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WISHES ================= -->
+<section class="section" id="wishes">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal">For your 24th year</span>
+      <h2 class="title reveal" data-delay="1">Birthday Wishes</h2>
+      <p class="lead reveal" data-delay="2">Six wishes from my heart to yours, for the year ahead and every year after.</p>
+    </div>
+    <div class="wishes">
+      <article class="wish glass reveal"><span class="n">1</span><div class="ic"><svg><use href="#i-smile"/></svg></div><h3>Endless happiness</h3><p>May your smile never fade, and may every day give you a new reason to laugh the way you do with me.</p></article>
+      <article class="wish glass reveal" data-delay="1"><span class="n">2</span><div class="ic"><svg><use href="#i-sun"/></svg></div><h3>Good health and peace</h3><p>May your body be strong, your mind be calm, and your heart always feel safe and light.</p></article>
+      <article class="wish glass reveal" data-delay="2"><span class="n">3</span><div class="ic"><svg><use href="#i-star"/></svg></div><h3>Dreams come true</h3><p>May every dream you carry find its way to you. I will be right beside you, cheering the loudest.</p></article>
+      <article class="wish glass reveal"><span class="n">4</span><div class="ic"><svg><use href="#i-path"/></svg></div><h3>Beautiful adventures</h3><p>May this year take you to new places, and may I be lucky enough to hold your hand on many of them.</p></article>
+      <article class="wish glass reveal" data-delay="1"><span class="n">5</span><div class="ic"><svg><use href="#i-moon"/></svg></div><h3>Strength on hard days</h3><p>When the days feel heavy, may you remember how loved you are. You never have to face anything alone.</p></article>
+      <article class="wish glass reveal" data-delay="2"><span class="n">6</span><div class="ic"><svg><use href="#i-home"/></svg></div><h3>A love that stays</h3><p>May you always feel how much I love you. This year, next year, and in every year of our future.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MEMORIES ================= -->
+<section class="section" id="memories">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal">Our Memories</span>
+      <h2 class="title reveal" data-delay="1">Moments of You</h2>
+      <p class="lead reveal" data-delay="2">Every picture holds a smile I fell for. Tap any photo to see it up close.</p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+    <div class="more-wrap"><button class="btn ghost" id="moreBtn" type="button">Show all memories</button></div>
+  </div>
+</section>
+
+<!-- ================= LETTER ================= -->
+<section class="section letter-sec" id="letter">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal">Special Message</span>
+      <h2 class="title reveal" data-delay="1">A Letter for You</h2>
+    </div>
+    <button class="envelope reveal" id="envelope" type="button" aria-expanded="false" aria-controls="letterText">
+      <span class="env-back"></span>
+      <span class="env-paper" aria-hidden="true">For Helmi</span>
+      <span class="env-front"></span>
+      <span class="env-flap"></span>
+      <span class="env-seal"><svg><use href="#i-heart"/></svg></span>
+      <span class="sr-only">Open the letter</span>
+    </button>
+    <p class="env-hint" id="envHint">Tap the envelope to open your letter</p>
+
+    <article class="letter" id="letterText" aria-live="polite">
+      <img src="images/thumbs/helmi-01.jpg" alt="Helmi" width="560" height="315" loading="lazy">
+      <p class="greet">My dearest Helmi,</p>
+      <p>Happy birthday, my love. As I write this, I keep smiling, because thinking about you does that to me. You have only been mine since the 13th of October, yet it already feels like my heart has known you for a lifetime.</p>
+      <p>Thank you for the way you laugh at my jokes, for the late night calls when we are both too sleepy to talk, for the photos you send me of your days, and for the gentle way you care about me. You make ordinary moments feel special, and you make me want to be a better person every single day.</p>
+      <p>On your 24th birthday, I want you to know this: you are beautiful, inside and out. You are strong, you are kind, and you are so deeply loved. Whatever this new year brings, I will be here. On your best days I will celebrate with you, and on your hard days I will hold you closer.</p>
+      <p>This is the first birthday we share, and I hope it is the first of many, many more. I cannot wait to build our future, one memory at a time.</p>
+      <p class="close">Forever yours, with all my heart,</p>
+      <p class="name">Vidi</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= SURPRISE ================= -->
+<section class="section surprise-sec" id="surprise">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow reveal">Just for you</span>
+      <h2 class="title reveal" data-delay="1">A Little Surprise</h2>
+      <p class="lead reveal" data-delay="2">There is one more gift waiting for you. Tap the box, my love.</p>
+    </div>
+    <button class="gift reveal" id="gift" type="button" aria-label="Open the surprise gift">
+      <span class="box"></span><span class="lid"></span><span class="rib-v"></span><span class="bow"></span>
+    </button>
+    <button class="btn" id="giftBtn" type="button"><svg><use href="#i-heart"/></svg>Open the gift</button>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p class="big">Forever With Love, From Vidi <span class="heart" aria-hidden="true">❤</span></p>
+  <small>For Helmi · Born 20 December 2002 · Together since 13 October 2026</small>
+</footer>
+
+<!-- Music control (uses audio/music.mp3 if present, otherwise a soft music box melody) -->
+<button class="music" id="music" type="button" aria-pressed="false">
+  <span class="disc"><svg id="musicIcon"><use href="#i-play"/></svg></span>
+  <span class="txt" id="musicTxt">Play music</span>
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+<audio id="bgm" src="audio/music.mp3" preload="none" loop></audio>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">&lsaquo;</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo">&rsaquo;</button>
+</div>
+
+<!-- Surprise modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3 id="modalTitle">Happy 24th, my love</h3>
+    <p>Out of everyone in this world, my heart chose you, and it would choose you again in every lifetime. You are my favourite person, my sweetest hello and my hardest goodbye.</p>
+    <p>Now close your eyes, make a wish, and blow out your candles.</p>
+    <div class="cake" aria-label="Birthday cake with candles">
+      <div class="candles" id="candles"></div>
+      <div class="tier t2"></div><div class="tier t1"></div>
+    </div>
+    <p class="cake-hint" id="cakeHint">Tap each candle to blow it out</p>
+    <p class="wish-made" id="wishMade">Your wish is safe with me. I love you, Helmi ❤</p>
+  </div>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
